@@ -1,5 +1,5 @@
-// Contêiner central para o conteúdo da página
-// Limita a largura e aplica estilos de leitura confortável
+// Contêiner central para o conteúdo da página.
+// Responsável por limitar a largura e aplicar estilos de leitura confortável.
 type ContentContainerProps = {
   children: React.ReactNode;
 };
