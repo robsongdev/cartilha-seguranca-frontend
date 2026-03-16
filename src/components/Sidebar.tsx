@@ -1,18 +1,28 @@
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+
 // Sidebar fixa para navegação entre capítulos da cartilha
-// Recebe a lista de capítulos e o capítulo ativo
-type SidebarProps = {
-  sections?: { id: string; label: string }[];
-  activeId?: string;
+// Usa rotas do Next.js e destaca a página ativa
+type NavItem = {
+  label: string;
+  href: string;
 };
 
-const defaultSections: SidebarProps["sections"] = [
-  { id: "introducao", label: "Introdução" },
-  { id: "conceitos-basicos", label: "Conceitos básicos" },
-  { id: "boas-praticas", label: "Boas práticas de segurança" },
-  { id: "casos-uso", label: "Casos de uso" },
+type SidebarProps = {
+  items?: NavItem[];
+};
+
+const defaultItems: NavItem[] = [
+  { label: "Home", href: "/" },
+  { label: "Introdução à Segurança Web", href: "/introducao-seguranca-web" },
+  { label: "Segurança para Iniciantes", href: "/seguranca-para-iniciantes" },
+  { label: "Vulnerabilidades Comuns", href: "/vulnerabilidades-comuns" },
+  { label: "Sobre o Projeto", href: "/sobre" },
 ];
 
-export function Sidebar({ sections = defaultSections, activeId }: SidebarProps) {
+export function Sidebar({ items = defaultItems }: SidebarProps) {
+  const pathname = usePathname();
+
   return (
     <aside className="sticky top-[4.5rem] h-[calc(100vh-4.5rem)] w-64 shrink-0 border-r bg-background/80 px-4 py-6">
       <nav className="space-y-3 text-sm">
@@ -20,12 +30,15 @@ export function Sidebar({ sections = defaultSections, activeId }: SidebarProps) 
           Capítulos
         </p>
         <ul className="space-y-1">
-          {sections.map((section) => {
-            const isActive = section.id === activeId;
+          {items.map((item) => {
+            const isActive =
+              pathname === item.href ||
+              (item.href !== "/" && pathname?.startsWith(item.href));
+
             return (
-              <li key={section.id}>
-                <a
-                  href={`#${section.id}`}
+              <li key={item.href}>
+                <Link
+                  href={item.href}
                   className={[
                     "block rounded-md px-2 py-1.5 transition-colors",
                     isActive
@@ -33,8 +46,8 @@ export function Sidebar({ sections = defaultSections, activeId }: SidebarProps) 
                       : "text-zinc-600 hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-300 dark:hover:bg-zinc-800 dark:hover:text-zinc-50",
                   ].join(" ")}
                 >
-                  {section.label}
-                </a>
+                  {item.label}
+                </Link>
               </li>
             );
           })}
