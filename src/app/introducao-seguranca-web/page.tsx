@@ -12,21 +12,33 @@ export default function IntroducaoSegurancaWebPage() {
         </h1>
 
         <p className="mt-4">
-          Segurança web é o conjunto de práticas, ferramentas e decisões de
-          arquitetura que ajudam a proteger aplicações, dados e pessoas
-          usuárias. Mesmo projetos pequenos podem expor informações sensíveis se
-          não forem planejados com esse cuidado desde o início.
+          Segurança em aplicações web é o esforço para garantir que o sistema se
+          comporte do jeito esperado, mesmo quando alguém tenta usá-lo de forma
+          maliciosa. Isso envolve proteger dados, impedir acessos indevidos e
+          reduzir ao máximo as chances de uma falha ser explorada.
         </p>
 
         <h2 className="mt-8 text-xl font-semibold tracking-tight">
-          Por que se preocupar com segurança desde o frontend?
+          Por que vulnerabilidades acontecem?
+        </h2>
+        <p className="mt-3">
+          Vulnerabilidades costumam surgir de combinações de fatores: prazos
+          apertados, falta de conhecimento em segurança, decisões de arquitetura
+          apressadas e até detalhes pequenos, como validações ausentes ou
+          tratamentos de erro incompletos. Muitas vezes não é “um grande erro”,
+          mas vários pequenos descuidos somados.
+        </p>
+
+        <h2 className="mt-8 text-xl font-semibold tracking-tight">
+          Por que desenvolvedores frontend precisam entender segurança?
         </h2>
         <p className="mt-3">
           O frontend é a parte da aplicação que está mais exposta. Qualquer
           pessoa com um navegador consegue inspecionar o código, testar
-          comportamentos inesperados e tentar explorar falhas. Pensar em
-          segurança no frontend significa validar entradas, tratar erros com
-          responsabilidade e evitar expor segredos no código.
+          comportamentos inesperados e tentar explorar falhas. Quem desenvolve
+          interfaces toma decisões importantes sobre como dados serão exibidos,
+          validados e enviados ao servidor, e isso tem impacto direto na
+          segurança da aplicação como um todo.
         </p>
 
         <h2 className="mt-8 text-xl font-semibold tracking-tight">

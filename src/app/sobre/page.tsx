@@ -12,10 +12,11 @@ export default function SobreProjetoPage() {
         </h1>
 
         <p className="mt-4">
-          Esta cartilha digital faz parte de um projeto extensionista voltado a
-          aproximar o tema de segurança frontend da prática cotidiana de
-          desenvolvimento. A ideia é oferecer um material acessível, gratuito e
-          fácil de consultar.
+          Esta cartilha digital faz parte de uma atividade extensionista
+          universitária dedicada à disseminação de boas práticas em segurança
+          web. O objetivo é aproximar o tema da realidade de quem está aprendendo
+          a desenvolver, mostrando que segurança não é um assunto exclusivo de
+          especialistas.
         </p>
 
         <h2 className="mt-8 text-xl font-semibold tracking-tight">
@@ -35,8 +36,9 @@ export default function SobreProjetoPage() {
         <p className="mt-3">
           Você pode utilizar a cartilha como trilha de estudo individual,
           referência rápida durante o desenvolvimento de novos recursos ou base
-          para oficinas e encontros sobre segurança web. À medida que o projeto
-          evoluir, novos capítulos e exemplos práticos poderão ser adicionados.
+          para oficinas, grupos de estudo e ações de extensão. À medida que o
+          projeto evoluir, novos capítulos, exemplos práticos e materiais de
+          apoio poderão ser adicionados.
         </p>
       </section>
     </Layout>

@@ -14,12 +14,33 @@ export default function SegurancaParaIniciantesPage() {
         <p className="mt-4">
           Começar a aprender segurança pode ser intimidante, mas o objetivo
           desta seção é mostrar que pequenos hábitos no dia a dia já fazem muita
-          diferença. Você não precisa ser especialista para escrever código um
-          pouco mais seguro.
+          diferença. Você não precisa ser especialista: com alguns conceitos
+          básicos já é possível evitar erros comuns que aparecem em muitos
+          projetos web.
         </p>
 
         <h2 className="mt-8 text-xl font-semibold tracking-tight">
-          Hábitos básicos ao desenvolver interfaces
+          O que é segurança web em termos simples?
+        </h2>
+        <p className="mt-3">
+          Segurança web é cuidar para que a sua aplicação não seja usada de um
+          jeito que cause dano a alguém. Isso inclui proteger dados pessoais,
+          impedir que pessoas não autorizadas acessem áreas restritas e evitar
+          que o sistema execute códigos ou ações que não estavam previstos.
+        </p>
+
+        <h2 className="mt-8 text-xl font-semibold tracking-tight">
+          Por que falhas acontecem?
+        </h2>
+        <p className="mt-3">
+          Falhas muitas vezes surgem quando uma funcionalidade é pensada apenas
+          pelo “caminho feliz”, sem imaginar usos indevidos. Entradas sem
+          validação, mensagens de erro muito detalhadas e falta de revisão de
+          código são exemplos de situações que abrem espaço para vulnerabilidades.
+        </p>
+
+        <h2 className="mt-8 text-xl font-semibold tracking-tight">
+          Pequenas boas práticas iniciais
         </h2>
         <p className="mt-3">
           Valide dados sempre que possível, desconfie de qualquer informação que

@@ -30,6 +30,41 @@ export default function VulnerabilidadesComunsPage() {
         </p>
 
         <h2 className="mt-8 text-xl font-semibold tracking-tight">
+          Cross-Site Request Forgery (CSRF)
+        </h2>
+        <p className="mt-3">
+          CSRF é um tipo de ataque em que uma pessoa mal-intencionada faz com
+          que o navegador da vítima envie uma requisição para outro site em que
+          ela já está autenticada. Do ponto de vista do frontend, é importante
+          entender o uso de tokens anti-CSRF e padrões de navegação que evitam
+          disparar ações sensíveis em simples cliques ou carregamentos de
+          página.
+        </p>
+
+        <h2 className="mt-8 text-xl font-semibold tracking-tight">
+          Exposição de dados sensíveis
+        </h2>
+        <p className="mt-3">
+          Exposição de dados acontece quando informações que deveriam ser
+          privadas aparecem em respostas de API, logs, mensagens de erro ou até
+          mesmo no código JavaScript enviado ao navegador. É importante revisar
+          o que realmente precisa chegar ao frontend e evitar retornar campos
+          desnecessários em estruturas de dados.
+        </p>
+
+        <h2 className="mt-8 text-xl font-semibold tracking-tight">
+          Armazenamento incorreto de tokens
+        </h2>
+        <p className="mt-3">
+          Tokens de autenticação e outros segredos não devem ser guardados em
+          qualquer lugar. Armazená-los em APIs acessíveis pelo JavaScript, como{" "}
+          <code>localStorage</code>, aumenta o impacto de um XSS. Em muitos
+          cenários, é mais seguro utilizar cookies com configurações adequadas,
+          definidos pelo backend, reduzindo o risco de acesso indevido via
+          scripts.
+        </p>
+
+        <h2 className="mt-8 text-xl font-semibold tracking-tight">
           Problemas de autenticação e sessão
         </h2>
         <p className="mt-3">
