@@ -16,9 +16,9 @@ type SidebarProps = {
 
 const defaultItems: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "Introdução à Segurança Web", href: "/introducao-seguranca-web" },
-  { label: "Segurança para Iniciantes", href: "/seguranca-para-iniciantes" },
-  { label: "Vulnerabilidades Comuns", href: "/vulnerabilidades-comuns" },
+  { label: "Introdução à Segurança", href: "/introducao" },
+  { label: "Prevenção de XSS", href: "/xss" },
+  { label: "Armazenamento de Tokens", href: "/tokens" },
   { label: "Sobre o Projeto", href: "/sobre" },
 ];
 
@@ -26,7 +26,7 @@ export function Sidebar({ items = defaultItems }: SidebarProps) {
   const pathname = usePathname();
 
   return (
-    <aside className="sticky top-[4.5rem] h-[calc(100vh-4.5rem)] w-64 shrink-0 border-r bg-background/80 px-4 py-6">
+    <aside className="sticky top-18 h-[calc(100vh-4.5rem)] w-64 shrink-0 border-r bg-background/80 px-4 py-6">
       <nav className="space-y-3 text-sm">
         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-500">
           Capítulos
